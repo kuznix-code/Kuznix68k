@@ -1,0 +1,8 @@
+hello
+echo a   b
+cat motd.txt
+cat missing
+ls
+nope
+
+exit
